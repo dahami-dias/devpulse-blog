@@ -6,7 +6,7 @@ Built with **HTML5, CSS3, JavaScript**, **PHP**, and **MySQL**.
 
 ---
 
-## 🚀 Key Features
+Key Features
 
 1. **Editorial Tech Identity**:
    - Clean serif typography (`Playfair Display`), crisp body text (`DM Sans`), and syntax-highlighted code blocks (`Fira Code`).
@@ -27,16 +27,16 @@ Built with **HTML5, CSS3, JavaScript**, **PHP**, and **MySQL**.
 5. **Environment Configuration (`.env`)**:
    - Database credentials managed via `.env` environment variables and `.env.example` template.
 
----
 
-## 🗄️ Database Architecture
+
+## Database Architecture
 
 - **`user` Table**: `id`, `username`, `email`, `password`, `role`, `created_at`
 - **`blogPost` Table**: `id`, `user_id`, `title`, `content`, `cover_image`, `created_at`, `updated_at`
 
----
 
-## 🛠️ Quick Local Setup
+
+## Quick Local Setup
 
 1. Copy `.env.example` to `.env`:
    ```bash
@@ -60,11 +60,9 @@ Built with **HTML5, CSS3, JavaScript**, **PHP**, and **MySQL**.
    ```bash
    php -S localhost:8000
    ```
-   Or place in XAMPP `htdocs` directory and open `http://localhost/blog-app/`.
+   Or place in XAMPP `htdocs` directory and open `http://localhost/dev pulse blog-app/`.
 
----
+## Demo Author Accounts
 
-## 🔑 Demo Author Accounts
-
-- Username: `alex_dev` | Password: `Password123!`
-- Username: `sarah_code` | Password: `Password123!`
+- Username: `dahamidias` | Password: `Password123`
+- Username: `ayodyadias` | Password: `Password456`

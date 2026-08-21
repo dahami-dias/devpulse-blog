@@ -19,8 +19,9 @@ if (!$id || !$pdo) {
 
 /*
  * Check whether the blog exists and belongs to
- * the currently logged-in user.
+ * the currently logged-in user...
  */
+
 $stmt = $pdo->prepare("
     SELECT id
     FROM blogPost
@@ -42,6 +43,7 @@ if (!$blog) {
 /*
  * Delete only the authenticated user's own blog.
  */
+
 $stmt = $pdo->prepare("
     DELETE FROM blogPost
     WHERE id = ? AND user_id = ?

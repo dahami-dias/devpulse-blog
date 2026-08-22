@@ -42,4 +42,3 @@ $pageTitle = $pageTitle ?? 'DevPulse';
 </header>
 
 <main>
--

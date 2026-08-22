@@ -27,40 +27,10 @@ Key Features
 5. **Environment Configuration (`.env`)**:
    - Database credentials managed via `.env` environment variables and `.env.example` template.
 
-
-
 ## Database Architecture
 
 - **`user` Table**: `id`, `username`, `email`, `password`, `role`, `created_at`
 - **`blogPost` Table**: `id`, `user_id`, `title`, `content`, `cover_image`, `created_at`, `updated_at`
-
-
-
-## Quick Local Setup
-
-1. Copy `.env.example` to `.env`:
-   ```bash
-   cp .env.example .env
-   ```
-
-2. Configure database credentials in `.env`:
-   ```ini
-   DB_HOST=localhost
-   DB_NAME=tech_blog_db
-   DB_USER=root
-   DB_PASS=
-   ```
-
-3. Import `database/schema.sql` into MySQL:
-   ```bash
-   mysql -u root -p < database/schema.sql
-   ```
-
-4. Serve the application:
-   ```bash
-   php -S localhost:8000
-   ```
-   Or place in XAMPP `htdocs` directory and open `http://localhost/dev pulse blog-app/`.
 
 ## Demo Author Accounts
 
